@@ -1,0 +1,11 @@
+function Digital = Digitalread(s0,s1,s2,s3,s4,s5,s6,s7,s8,s9)
+Digital(:,:,1)   =imresize(im2bw(im2gray(s0),graythresh(im2gray(s0))),[160 80],'bilinear');
+Digital(:,:,2)   =imresize(im2bw(im2gray(s1),graythresh(im2gray(s1))),[160 80],'bilinear');
+Digital(:,:,3)   =imresize(im2bw(im2gray(s2),graythresh(im2gray(s2))),[160 80],'bilinear');
+Digital(:,:,4)   =imresize(im2bw(im2gray(s3),graythresh(im2gray(s3))),[160 80],'bilinear');
+Digital(:,:,5)   =imresize(im2bw(im2gray(s4),graythresh(im2gray(s4))),[160 80],'bilinear');
+Digital(:,:,6)   =imresize(im2bw(im2gray(s5),graythresh(im2gray(s5))),[160 80],'bilinear');
+Digital(:,:,7)   =imresize(im2bw(im2gray(s6),graythresh(im2gray(s6))),[160 80],'bilinear');
+Digital(:,:,8)   =imresize(im2bw(im2gray(s7),graythresh(im2gray(s7))),[160 80],'bilinear');
+Digital(:,:,9)   =imresize(im2bw(im2gray(s8),graythresh(im2gray(s8))),[160 80],'bilinear');
+Digital(:,:,10)  =imresize(im2bw(im2gray(s9),graythresh(im2gray(s9))),[160 80],'bilinear');

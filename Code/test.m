@@ -1,0 +1,1 @@
+I=imread("F:\User183\Desktop\2025数字图像处理\期末\期末\Code\1.jpg");
